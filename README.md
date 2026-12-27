@@ -4,7 +4,6 @@
 
 - **Chipset**: GCT GDM7243Q, Dual-core (1 core as Application Processor + 1 core as Baseband Processor)
 - **RAM**: 128MiB (1Gbit DDR2, Elpida), 73.6MB available to Application Processor and ~54MB available to Baseband Processor
-
 - **CPU Architecture**: ARM Cortex-A7 (`ARMv7`), revision r0p4  (`0x41` / `0xc07`).
 - **Clock Speed**: 832 MHz (based on BogoMIPS and the usual ratio of 2:1 on Cortex-A7, `1652.73 ÷ 2 ≈ 826.3 MHz`).
 - **Instruction Set**: Full hardware floating-point, NEON SIMD, and hardware integer division support. (`neon`, `vfpv4`, `idiva`)
